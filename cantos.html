@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Os três cantos · Snoopy Café</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,400..600&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="47" fill="#0F4A35" stroke="#E8923A" stroke-width="2.5"/>
+          <path id="cpath" d="M 50,50 m -36,0 a 36,36 0 1,1 72,0" fill="none"/>
+          <text font-family="Fraunces, serif" font-size="10.5" font-weight="700" fill="#F7F1E6" letter-spacing="1.5">
+            <textPath href="#cpath" startOffset="50%" text-anchor="middle">CAFÉ · ESTUDOS · ARTES</textPath>
+          </text>
+          <circle cx="50" cy="58" r="22" fill="#F7F1E6"/>
+          <text x="50" y="64" font-family="Fraunces, serif" font-size="19" font-weight="700" fill="#A8501F" text-anchor="middle">EMK</text>
+          <path d="M37 40 q13 -10 26 0" stroke="#0F4A35" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+          <path d="M50 30 q2 -5 0 -9" stroke="#E8923A" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand__text">Snoopy Café</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="index.html" class="">Início</a>
+      <a href="conceito.html" class="">Conceito</a>
+      <a href="cantos.html" class="active">Os três cantos</a>
+      <a href="sustentavel.html" class="">Sustentabilidade</a>
+      <a href="artistas.html" class="">Artistas locais</a>
+      <a href="galeria.html" class="">Galeria</a>
+      <a href="visite.html" class="">Visite e contato</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="cantos" style="border-top:none; padding-top:3.5rem;">
+    <div class="cantos__head reveal">
+      <p class="eyebrow">os três cantos</p>
+      <h2>Café, estudo e arte sob o mesmo teto</h2>
+    </div>
+    <div class="cantos__grid">
+      <article class="canto reveal">
+        <div class="canto__icon">☕</div>
+        <h3>Café de origem</h3>
+        <p>Grãos torrados localmente, servidos sem corrida — pra acompanhar
+        um capítulo, um caderno ou uma conversa longa.</p>
+      </article>
+      <article class="canto reveal">
+        <div class="canto__icon">📚</div>
+        <h3>Cabines de estudo</h3>
+        <p>Cantos reservados com tomada, luz direcionada e silêncio de
+        biblioteca — pensados pra quem precisa de foco de verdade.</p>
+      </article>
+      <article class="canto reveal">
+        <div class="canto__icon">🎨</div>
+        <h3>Galeria viva</h3>
+        <p>Paredes que mudam de mês em mês com obras de artistas da região.
+        Você toma café perto de arte que você pode comprar.</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>Snoopy Café · café, estudos e artes — projeto conceitual, ainda não inaugurado.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

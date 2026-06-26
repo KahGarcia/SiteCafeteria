@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sustentabilidade · Snoopy Café</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,400..600&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="47" fill="#0F4A35" stroke="#E8923A" stroke-width="2.5"/>
+          <path id="cpath" d="M 50,50 m -36,0 a 36,36 0 1,1 72,0" fill="none"/>
+          <text font-family="Fraunces, serif" font-size="10.5" font-weight="700" fill="#F7F1E6" letter-spacing="1.5">
+            <textPath href="#cpath" startOffset="50%" text-anchor="middle">CAFÉ · ESTUDOS · ARTES</textPath>
+          </text>
+          <circle cx="50" cy="58" r="22" fill="#F7F1E6"/>
+          <text x="50" y="64" font-family="Fraunces, serif" font-size="19" font-weight="700" fill="#A8501F" text-anchor="middle">EMK</text>
+          <path d="M37 40 q13 -10 26 0" stroke="#0F4A35" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+          <path d="M50 30 q2 -5 0 -9" stroke="#E8923A" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand__text">Snoopy Café</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="index.html" class="">Início</a>
+      <a href="conceito.html" class="">Conceito</a>
+      <a href="cantos.html" class="">Os três cantos</a>
+      <a href="sustentavel.html" class="active">Sustentabilidade</a>
+      <a href="artistas.html" class="">Artistas locais</a>
+      <a href="galeria.html" class="">Galeria</a>
+      <a href="visite.html" class="">Visite e contato</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="sustentavel" style="padding-top:3.5rem;">
+    <div class="sustentavel__inner">
+      <p class="eyebrow eyebrow--light">sustentabilidade</p>
+      <h2>Cada xícara deixa um rastro melhor</h2>
+      <div class="sustentavel__grid">
+        <div class="sust-item reveal">
+          <span class="sust-num">♻︎</span>
+          <h3>Resíduo quase zero</h3>
+          <p>Borra de café compostada e doada a 2 hortas comunitárias do
+          bairro, embalagens reutilizáveis e copos com desconto pra quem
+          traz o próprio.</p>
+        </div>
+        <div class="sust-item reveal">
+          <span class="sust-num">❤︎</span>
+          <h3>5% de cada compra, doação real</h3>
+          <p>5% do valor de cada pedido vai pra uma causa local escolhida
+          a cada trimestre — com prestação de contas aberta, publicada
+          aqui no site, sem letra miúda.</p>
+        </div>
+        <div class="sust-item reveal">
+          <span class="sust-num">🌱</span>
+          <h3>Grão de até 80 km de distância</h3>
+          <p>Parceria com pequenos produtores da região — meta de manter
+          pelo menos 80% do café servido vindo de até 80 km de distância
+          da loja.</p>
+        </div>
+      </div>
+
+      <div class="sust-example reveal">
+        <p class="eyebrow eyebrow--light">exemplo (fictício, pra ilustrar a ideia)</p>
+        <p>"No trimestre piloto, a meta seria destinar a doação de 5% pra
+        o Instituto Aprender — apoio a material escolar de crianças da
+        região. O valor exato e o destino mudam a cada ciclo e ficam
+        publicados aqui."</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>Snoopy Café · café, estudos e artes — projeto conceitual, ainda não inaugurado.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

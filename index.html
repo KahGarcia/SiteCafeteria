@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Início · Snoopy Café</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,400..600&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="47" fill="#0F4A35" stroke="#E8923A" stroke-width="2.5"/>
+          <path id="cpath" d="M 50,50 m -36,0 a 36,36 0 1,1 72,0" fill="none"/>
+          <text font-family="Fraunces, serif" font-size="10.5" font-weight="700" fill="#F7F1E6" letter-spacing="1.5">
+            <textPath href="#cpath" startOffset="50%" text-anchor="middle">CAFÉ · ESTUDOS · ARTES</textPath>
+          </text>
+          <circle cx="50" cy="58" r="22" fill="#F7F1E6"/>
+          <text x="50" y="64" font-family="Fraunces, serif" font-size="19" font-weight="700" fill="#A8501F" text-anchor="middle">EMK</text>
+          <path d="M37 40 q13 -10 26 0" stroke="#0F4A35" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+          <path d="M50 30 q2 -5 0 -9" stroke="#E8923A" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand__text">Snoopy Café</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="index.html" class="active">Início</a>
+      <a href="conceito.html" class="">Conceito</a>
+      <a href="cantos.html" class="">Os três cantos</a>
+      <a href="sustentavel.html" class="">Sustentabilidade</a>
+      <a href="artistas.html" class="">Artistas locais</a>
+      <a href="galeria.html" class="">Galeria</a>
+      <a href="visite.html" class="">Visite e contato</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="hero">
+    <div class="hero__leaf hero__leaf--1" aria-hidden="true">🍃</div>
+    <div class="hero__leaf hero__leaf--2" aria-hidden="true">🍃</div>
+    <div class="hero__content">
+      <p class="eyebrow">um projeto ainda em rascunho</p>
+      <h1 class="hero__title">
+        Boas ideias<br>começam com <em>café</em><br>e um plano.
+      </h1>
+      <p class="hero__lead">
+        Uma cafeteria pensada pra ficar — onde você estuda com calma,
+        descobre arte de gente da sua cidade e sabe que cada xícara
+        ajuda alguém além do balcão.
+      </p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="conceito.html">Conhecer a ideia</a>
+        <a class="btn btn--ghost" href="visite.html">Onde vai ficar</a>
+      </div>
+    </div>
+    <div class="hero__frame" aria-hidden="true">
+      <div class="hero__frame-light"></div>
+      <div class="hero__frame-cup">☕</div>
+    </div>
+  </section>
+
+  <section class="cantos" style="border-top:none;">
+    <div class="cantos__head reveal">
+      <p class="eyebrow">um passeio rápido</p>
+      <h2>Quatro páginas, uma ideia só</h2>
+    </div>
+    <div class="cantos__grid">
+      <article class="canto reveal">
+        <div class="canto__icon">💡</div>
+        <h3>Conceito</h3>
+        <p>O que é o Snoopy Café e por que ele existe.</p>
+        <a class="btn btn--ghost" style="margin-top:1rem;" href="conceito.html">Ver conceito</a>
+      </article>
+      <article class="canto reveal">
+        <div class="canto__icon">🪑</div>
+        <h3>Os três cantos</h3>
+        <p>Café, estudo e arte — como o espaço se divide.</p>
+        <a class="btn btn--ghost" style="margin-top:1rem;" href="cantos.html">Ver os cantos</a>
+      </article>
+      <article class="canto reveal">
+        <div class="canto__icon">♻︎</div>
+        <h3>Sustentabilidade</h3>
+        <p>O que muda na prática, sem letra miúda.</p>
+        <a class="btn btn--ghost" style="margin-top:1rem;" href="sustentavel.html">Ver sustentabilidade</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="fluxo">
+    <div class="fluxo__head reveal">
+      <p class="eyebrow">como navegar</p>
+      <h2>O caminho que a pessoa percorre no site</h2>
+    </div>
+    <div class="fluxo__steps reveal">
+      <div class="fluxo__step">
+        <span class="fluxo__num">1</span>
+        <h4>Início</h4>
+        <p>Chega pelo hero e entende a proposta em uma frase.</p>
+      </div>
+      <span class="fluxo__arrow" aria-hidden="true">→</span>
+      <div class="fluxo__step">
+        <span class="fluxo__num">2</span>
+        <h4>Conceito</h4>
+        <p>Entende o porquê: estudo + café + arte, sem pressa.</p>
+      </div>
+      <span class="fluxo__arrow" aria-hidden="true">→</span>
+      <div class="fluxo__step">
+        <span class="fluxo__num">3</span>
+        <h4>Cantos / Galeria / Artistas</h4>
+        <p>Explora o espaço, vê fotos e conhece quem expõe.</p>
+      </div>
+      <span class="fluxo__arrow" aria-hidden="true">→</span>
+      <div class="fluxo__step">
+        <span class="fluxo__num">4</span>
+        <h4>Visite e contato</h4>
+        <p>Decide: manda uma mensagem ou guarda a ideia pra depois.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>Snoopy Café · café, estudos e artes — projeto conceitual, ainda não inaugurado.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

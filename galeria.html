@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeria · Snoopy Café</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,400..600&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="47" fill="#0F4A35" stroke="#E8923A" stroke-width="2.5"/>
+          <path id="cpath" d="M 50,50 m -36,0 a 36,36 0 1,1 72,0" fill="none"/>
+          <text font-family="Fraunces, serif" font-size="10.5" font-weight="700" fill="#F7F1E6" letter-spacing="1.5">
+            <textPath href="#cpath" startOffset="50%" text-anchor="middle">CAFÉ · ESTUDOS · ARTES</textPath>
+          </text>
+          <circle cx="50" cy="58" r="22" fill="#F7F1E6"/>
+          <text x="50" y="64" font-family="Fraunces, serif" font-size="19" font-weight="700" fill="#A8501F" text-anchor="middle">EMK</text>
+          <path d="M37 40 q13 -10 26 0" stroke="#0F4A35" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+          <path d="M50 30 q2 -5 0 -9" stroke="#E8923A" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand__text">Snoopy Café</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="index.html" class="">Início</a>
+      <a href="conceito.html" class="">Conceito</a>
+      <a href="cantos.html" class="">Os três cantos</a>
+      <a href="sustentavel.html" class="">Sustentabilidade</a>
+      <a href="artistas.html" class="">Artistas locais</a>
+      <a href="galeria.html" class="active">Galeria</a>
+      <a href="visite.html" class="">Visite e contato</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="galeria-intro reveal">
+    <p class="eyebrow">galeria</p>
+    <h2>Um gostinho do que vai estar nas paredes e na xícara</h2>
+    <p>
+      Os espaços abaixo são reservados pras fotos reais do projeto — comidas,
+      obras de artistas e os cantos de estudo. Troque o <code>src</code> de
+      cada imagem no código pelo arquivo que você quiser usar.
+    </p>
+  </section>
+
+  <div class="tabs" role="tablist" aria-label="Filtrar galeria">
+    <button class="tab-btn is-active" data-filter="todos">Tudo</button>
+    <button class="tab-btn" data-filter="comida">Comidas</button>
+    <button class="tab-btn" data-filter="arte">Artes</button>
+    <button class="tab-btn" data-filter="espaco">Espaços de estudo</button>
+  </div>
+
+  <div class="gallery-grid" id="galleryGrid">
+
+    <div class="gallery-card" data-category="comida" data-caption="Café especial servido na cabine">
+      <span class="gallery-card__tag">comida</span>
+      <img src="https://images.unsplash.com/photo-1678482699002-db7ec5012572?fm=jpg&q=60&w=1200&auto=format&fit=crop" alt="Café especial servido na cabine">
+      <div class="gallery-card__placeholder">
+        <span class="ph-icon">☕</span>
+        Foto: café especial
+        <code>images/comida-1.jpg</code>
+      </div>
+    </div>
+
+    <div class="gallery-card" data-category="comida" data-caption="Bolo ou doce do dia, servido na mesa de madeira">
+      <span class="gallery-card__tag">comida</span>
+      <img src="" alt="Doce do dia servido na mesa de madeira">
+      <div class="gallery-card__placeholder">
+        <span class="ph-icon">🍰</span>
+        Foto: doce do dia
+        <code>images/comida-2.jpg</code>
+      </div>
+    </div>
+
+    <div class="gallery-card" data-category="comida" data-caption="Sanduíche ou prato salgado da casa">
+      <span class="gallery-card__tag">comida</span>
+      <img src="" alt="Prato salgado da casa">
+      <div class="gallery-card__placeholder">
+        <span class="ph-icon">🥪</span>
+        Foto: prato salgado
+        <code>images/comida-3.jpg</code>
+      </div>
+    </div>
+
+    <div class="gallery-card" data-category="arte" data-caption="Quadro de artista local exposto na parede">
+      <span class="gallery-card__tag">arte</span>
+      <img src="https://images.unsplash.com/photo-1554907984-15263bfd63bd?fm=jpg&q=60&w=1200&auto=format&fit=crop" alt="Quadro de artista local exposto na parede">
+      <div class="gallery-card__placeholder">
+        <span class="ph-icon">🎨</span>
+        Foto: quadro exposto
+        <code>images/arte-1.jpg</code>
+      </div>
+    </div>
+
+    <div class="gallery-card" data-category="arte" data-caption="Detalhe de ilustração em exposição">
+      <span class="gallery-card__tag">arte</span>
+      <img src="" alt="Detalhe de ilustração em exposição">
+      <div class="gallery-card__placeholder">
+        <span class="ph-icon">🖼️</span>
+        Foto: detalhe da obra
+        <code>images/arte-2.jpg</code>
+      </div>
+    </div>
+
+    <div class="gallery-card" data-category="arte" data-caption="Artista local montando a exposição do mês">
+      <span class="gallery-card__tag">arte</span>
+      <img src="" alt="Artista local montando a exposição">
+      <div class="gallery-card__placeholder">
+        <span class="ph-icon">🖌️</span>
+        Foto: montagem da expo
+        <code>images/arte-3.jpg</code>
+      </div>
+    </div>
+
+    <div class="gallery-card" data-category="espaco" data-caption="Cabine individual de estudo, vista geral">
+      <span class="gallery-card__tag">espaço</span>
+      <img src="https://images.unsplash.com/photo-1745415949985-e4e50e6ab8ee?fm=jpg&q=60&w=1200&auto=format&fit=crop" alt="Cabine individual de estudo">
+      <div class="gallery-card__placeholder">
+        <span class="ph-icon">📚</span>
+        Foto: cabine de estudo
+        <code>images/espaco-1.jpg</code>
+      </div>
+    </div>
+
+    <div class="gallery-card" data-category="espaco" data-caption="Mesa com notebook, caderno e luz quente">
+      <span class="gallery-card__tag">espaço</span>
+      <img src="" alt="Mesa de estudo com notebook e luz quente">
+      <div class="gallery-card__placeholder">
+        <span class="ph-icon">💡</span>
+        Foto: mesa de estudo
+        <code>images/espaco-2.jpg</code>
+      </div>
+    </div>
+
+    <div class="gallery-card" data-category="espaco" data-caption="Vista geral do salão com plantas e cabines">
+      <span class="gallery-card__tag">espaço</span>
+      <img src="" alt="Vista geral do salão com plantas e cabines">
+      <div class="gallery-card__placeholder">
+        <span class="ph-icon">🌿</span>
+        Foto: salão completo
+        <code>images/espaco-3.jpg</code>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox__close" id="lightboxClose" aria-label="Fechar">×</button>
+  <div class="lightbox__box">
+    <img class="lightbox__img" id="lightboxImg" src="" alt="">
+    <div class="lightbox__caption" id="lightboxCaption"></div>
+  </div>
+</div>
+
+<footer class="footer">
+  <p>Snoopy Café · café, estudos e artes — projeto conceitual, ainda não inaugurado.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
